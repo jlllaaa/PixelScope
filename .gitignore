@@ -1,0 +1,8 @@
+dist/
+*.exe
+*.zip
+*.dll
+HANDOFF.md
+聊天文字记录.md
+.DS_Store
+Thumbs.db
